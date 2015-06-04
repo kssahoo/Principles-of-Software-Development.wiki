@@ -2,15 +2,16 @@ Welcome to the Principles-of-Software-Development wiki!
 
 This is a webmail project. The project requirements are building a website which acts as web-based email client server.
 
-Link to my Webmail Client:
+**Link to my Webmail Client**:
 [Webmail](http://192.241.239.56:8080/)
 
 Credentials(Existing account)
-Email/Id : keertisahoo
+**Email/Id : keertisahoo**
 
-Password : a
+**Password : a**
 
 OR
+
 You can register for a new user by clicking "Register" on home page.
 
 In the register page, enter id(not an email) and password of your choice and click "Submit"
