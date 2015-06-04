@@ -7,14 +7,20 @@ Link to my Webmail Client:
 
 Credentials(Existing account)
 Email/Id : keertisahoo
+
 Password : a
 
 OR
 You can register for a new user by clicking "Register" on home page.
+
 In the register page, enter id(not an email) and password of your choice and click "Submit"
+
 After this step, you will be redirected to home page to login with the new account's credentials.
+
 After Logging in, you will be redirected to the "Account" page where you need to add an account. So, select "Add Account".
+
 The above selection will take you to "addaccount" page where you need to enter the email, password, smtp and pop details. Finally, click "Submit" to add new account details.
+
 On the account page make your choice of selection among the email ids/accounts and start exploring the webmail client.
 
 
