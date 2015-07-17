@@ -25,5 +25,9 @@ The above selection will take you to "addaccount" page where you need to enter t
 
 On the account page make your choice of selection among the email ids/accounts and start exploring the webmail client.
 
+Screen shot of Webmail Client:
+
+![](/Users/keertisekharsahoo/Desktop/Screen Shot 2015-07-17 at 1.02.55 PM.png)
+
 
 
